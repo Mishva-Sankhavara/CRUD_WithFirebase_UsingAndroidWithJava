@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CrudDemoExample</string>
+    <string name="msg_token_fmt">FCM Registration Token: %s</string>
+</resources>
